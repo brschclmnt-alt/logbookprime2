@@ -15,3 +15,4 @@ android/.idea/
 android/*.iml
 android/app/src/main/assets/public/
 android/app/src/main/assets/capacitor.config.json
+vite.config.js
