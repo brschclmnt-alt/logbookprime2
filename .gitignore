@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-ssr/
+.DS_Store
+*.local
+
+# Android — on garde le projet (build.gradle, res/, manifest…) mais pas les
+# artefacts générés localement ni les fichiers spécifiques à la machine.
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/
+android/local.properties
+android/.idea/
+android/*.iml
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json

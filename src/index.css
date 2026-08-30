@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  overscroll-behavior-y: none; /* Empecher le pull-to-refresh natif du navigateur web si on a le notre */
+}
+
+/* Masquer les scrollbars pour un look plus "app" */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

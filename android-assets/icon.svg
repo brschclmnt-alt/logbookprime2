@@ -1,0 +1,30 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="-5%" r="75%">
+      <stop offset="0%" stop-color="#2A1710"/>
+      <stop offset="60%" stop-color="#141210"/>
+      <stop offset="100%" stop-color="#0E0D0B"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B35"/>
+      <stop offset="100%" stop-color="#FF453A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+
+  <!-- barbell stylisé -->
+  <g stroke="url(#bar)" stroke-linecap="round">
+    <line x1="180" y1="512" x2="844" y2="512" stroke-width="34"/>
+  </g>
+  <g fill="url(#bar)">
+    <rect x="150" y="392" width="64" height="240" rx="20"/>
+    <rect x="810" y="392" width="64" height="240" rx="20"/>
+    <rect x="230" y="432" width="46" height="160" rx="14" opacity="0.85"/>
+    <rect x="748" y="432" width="46" height="160" rx="14" opacity="0.85"/>
+  </g>
+
+  <!-- Monogramme "L" fondu au centre, façon Barlow Condensed Black -->
+  <text x="512" y="612" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif"
+        font-weight="900" font-size="300" fill="#FAF6F0" letter-spacing="-8">L</text>
+</svg>
